@@ -1,0 +1,23 @@
+{
+  "name": "Gemini Eye",
+  "version": "1.0",
+  "manifest_version": 3,
+  "web_accessible_resources": [
+    {
+      "resources": ["images/photo_camera_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "permissions": [
+    "activeTab" 
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gemini.google.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+
+#video {
+        /* 90度回転させる */
+        transform: rotate(90deg);
+
+        /* 回転するとレイアウトが崩れることがあるため、必要なら余白調整 */
+        margin-top: 20px; 
+        margin-bottom: 20px;
+}
